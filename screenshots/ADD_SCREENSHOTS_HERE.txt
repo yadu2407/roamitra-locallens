@@ -1,0 +1,1 @@
+Capture actual browser screenshots after running index.html. Save desktop.png and mobile.png in this folder. Do not submit this instruction file as a screenshot.
